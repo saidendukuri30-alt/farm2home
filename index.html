@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm2Home - Direct Farm to Consumer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div class="login-container" id="loginPage">
+        <div class="login-box">
+            <h2>🌾 Farm2Home Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="login()">Login</button>
+            <p class="error" id="errorMsg">Invalid credentials!</p>
+            <p class="hint">Demo: username = farmer, password = 1234</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content" id="mainContent">
+        
+        <nav class="navbar">
+            <div class="logo">🌾 Farm2Home</div>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#farmers">Farmers</a>
+                <a href="#deals">Deals</a>
+                <a href="#delivery">Delivery</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </nav>
+
+        <section class="hero">
+            <h1>Direct From Farm To Your Home</h1>
+            <p>Fresh, organic, affordable. Connect with local farmers.</p>
+        </section>
+
+        <!-- 1. BROWSE PRODUCTS -->
+        <section id="products">
+            <h2 class="section-title">Browse Fresh Products</h2>
+            <div class="products" id="productsGrid">
+                <!-- JS tho products vastay ikkada -->
+            </div>
+        </section>
+
+        <!-- 2. MEET THE FARMERS -->
+        <section id="farmers" style="background:#f9f9f9;">
+            <h2 class="section-title">Meet Our Farmers</h2>
+            <div class="farmers" id="farmersGrid">
+                <!-- JS tho farmers vastaru -->
+            </div>
+        </section>
+
+        <!-- 3. WEEKLY DEALS -->
+        <section id="deals" class="deals">
+            <h2 class="section-title">Weekly Deals</h2>
+            <div class="deal-banner">🔥 This Week: 20% OFF on All Vegetables! 🔥</div>
+            <div class="products" id="dealsGrid"></div>
+        </section>
+
+        <!-- 4. DELIVERY AREAS -->
+        <section id="delivery">
+            <h2 class="section-title">Delivery Areas</h2>
+            <div class="delivery-grid">
+                <div class="area-box"><h3>Hyderabad</h3><p>Same day delivery</p></div>
+                <div class="area-box"><h3>Vijayawada</h3><p>Next day delivery</p></div>
+                <div class="area-box"><h3>Guntur</h3><p>Next day delivery</p></div>
+                <div class="area-box"><h3>Visakhapatnam</h3><p>2 days delivery</p></div>
+            </div>
+        </section>
+
+        <!-- 5. CUSTOMER REVIEWS -->
+        <section id="reviews" style="background:#f9f9f9;">
+            <h2 class="section-title">Customer Reviews</h2>
+            <div class="reviews" id="reviewsGrid"></div>
+        </section>
+
+        <footer>
+            <p>© 2026 Farm2Home. Connecting Farmers & Families.</p>
+            <p>Hyderabad, Telangana | support@farm2home.com</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
